@@ -1,0 +1,41 @@
+{
+  "name": "@crmleaf/invoice-generator",
+  "version": "1.0.0",
+  "description": "GST-compliant invoices with HSN/SAC codes and tax breakdowns.",
+  "keywords": ["invoice", "gst", "pdf", "hsn", "sac", "india", "laravel"],
+  "license": "MIT",
+  "homepage": "https://www.indpayroll.com/free-tools/invoice-generator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crmleaf/invoice-generator.git",
+    "directory": "tools/invoice-generator"
+  },
+  "bugs": {
+    "url": "https://github.com/crmleaf/invoice-generator/issues"
+  },
+  "type": "module",
+  "main": "./js/index.js",
+  "types": "./js/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./js/index.d.ts",
+      "default": "./js/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "js",
+    "resources/assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@crmleaf/payroll-js": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
