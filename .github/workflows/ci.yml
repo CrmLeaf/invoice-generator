@@ -1,9 +1,8 @@
 name: CI
 
-# The mirror's own CI. It proves crmleaf/invoice-generator installs and passes on its
-# own, with nothing from the monorepo present - which is the whole promise of a
-# tool you can require by itself.
-
+# This package's own CI. It proves that crmleaf/invoice-generator
+# installs and passes on its own, with nothing else from the suite present,
+# which is the whole promise of a tool you can require by itself.
 
 on:
   push:
